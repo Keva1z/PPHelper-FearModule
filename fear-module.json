@@ -1,7 +1,7 @@
 {
   "id": "pphelper",
   "name": "Pickup Point Helper",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "author": "Keva1z",
   "description": "Utilities for Pickup Points.",
   "entrypoint": "main.py",

@@ -1,6 +1,6 @@
 [project]
 name = "PPHelper-Module"
-version = "1.0.0"
+version = "1.0.3"
 description = "Utilities for Pickup Points."
 readme = "README.md"
 authors = [{ name = "Keva1z", email = "Keva1z@yandex.ru" }]

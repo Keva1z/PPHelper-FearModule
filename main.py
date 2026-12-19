@@ -10,7 +10,7 @@ from .handlers import find  # ty: ignore[import-not-found]
 
 class PPHelper(Module):
     name: str = "Pickup Point Helper"
-    version: str = "1.0.0"
+    version: str = "1.0.3"
     author: str = "Keva1z"
 
     def __init__(self, client: FearClient) -> None:
