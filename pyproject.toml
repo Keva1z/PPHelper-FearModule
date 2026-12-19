@@ -1,7 +1,7 @@
 [project]
-name = "fear-module-template"
-version = "1.0.2"
-description = "Add your description here"
+name = "PPHelper-Module"
+version = "1.0.0"
+description = "Utilities for Pickup Points."
 readme = "README.md"
 authors = [{ name = "Keva1z", email = "Keva1z@yandex.ru" }]
 requires-python = ">=3.14"
@@ -21,9 +21,7 @@ requires = ["uv_build>=0.13.14,<0.14"]
 build-backend = "uv_build"
 
 [dependency-groups]
-dev = [
-    "ruff>=0.17.8",
-]
+dev = ["ruff>=0.17.8"]
 
 [tool.uv.build-backend]
 module-name = "scripts"
